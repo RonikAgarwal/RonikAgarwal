@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Ronik Agarwal 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;Building+quotation+%26+catalog+tools;Turning+ideas+into+working+products" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Exploring+AI%2C+automation+%26+real-world+tools;Building+quotation+%26+catalog+tools;Turning+ideas+into+working+products" alt="Typing SVG" />
 </p>
 
 <p align="center">
